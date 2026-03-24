@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Final Project Management System - OOP Analysis & Reflection
 
@@ -130,3 +131,6 @@ Hal baru yang dapat saya pelajari adalah saya belajar bahwa program bisa dibuat 
 
 ### 3. Jika sistem ini dikembangkan lebih lanjut, fitur apa yang akan ditambahkan?
 Jika dikembangkan lagi, saya ingin menambahkan fitur seperti edit data, hapus data, dan status presentasi (sudah atau belum). Dengan begitu program akan lebih lengkap dan mudah digunakan.
+=======
+# tes-repo-tes
+>>>>>>> 056a5c29b887adb1787bc0f6627dca57ef0ec9c7
